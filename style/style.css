@@ -1,0 +1,284 @@
+/* ==========================================
+   1. BRAND STYLE & NAVBAR (ANGKOR MART)
+   ========================================== */
+.navbar {
+    background-color: #000000f0 !important;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+body {
+    background-color: #ffffff;
+}
+
+.navbar-brand {
+    font-size: 38px;
+    font-weight: bold;
+    margin-left: 50px;
+    color: #14ff1c;
+}
+
+.navbar-brand .brand-highlight {
+    color: #ffa600;
+}
+
+.navbar-brand:hover {
+    background-color: transparent !important;
+    color: #ffa600 !important;
+}
+
+.navbar-brand:hover .brand-highlight {
+    color: #11ff00 !important;
+}
+
+/* ស្ទីលសម្រាប់ប៊ូតុងទូរស័ព្ទ (Burger Button) ឱ្យស៊ីគ្នានឹងរបារខ្មៅ */
+.navbar-toggler {
+    border: 1px solid rgba(255, 255, 255, 0.25) !important;
+    background-color: rgba(255, 255, 255, 0.1) !important;
+    padding: 6px 10px;
+    border-radius: 8px;
+}
+
+.navbar-toggler:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    filter: invert(1) !important;
+}
+
+
+/* ==========================================
+   2. MENU STYLE & SEARCH INPUT
+   ========================================== */
+.Menu {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+    margin-left: auto;
+    margin-right: 20px;
+}
+
+.Menu li {
+    margin: 0 10px;
+    font-size: 20px;
+    font-weight: bold;
+    position: relative;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+}
+
+.Menu a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 12px;
+    border-radius: 10px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.Menu a:hover {
+    color: #ffffff;
+    background-color: rgb(255, 166, 0);
+}
+
+.Menu input {
+    padding: 6px 12px 6px 35px;
+    border-radius: 20px;
+    border: 1px solid #cccccc;
+    outline: none;
+    background-color: #ffffff;
+    color: #333333;
+    width: 400px;
+}
+
+.Menu i {
+    color: #666666;
+    font-size: 16px;
+    cursor: pointer;
+    position: absolute;
+    left: 12px;
+    z-index: 1;
+    pointer-events: none;
+}
+
+
+/* ==========================================
+   3. SLIDE SHOW (CAROUSEL)
+   ========================================== */
+.carousel-inner img {
+    width: 100%;
+    height: 400px;
+    margin-top: 100px;
+}
+
+
+/* ==========================================
+   4. PRODUCT ROW & CARD STYLES
+   ========================================== */
+.custom-row-bg {
+    background-color: #f8f9fa; 
+    padding: 24px;            
+    border-radius: 16px;       
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.02); 
+}
+
+.product-card {
+    background-color: #ffffff !important; 
+    border: none !important;              
+    border-radius: 16px !important;        
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); 
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease;     
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-8px); 
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12); 
+}
+
+.product-card img {
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover img {
+    transform: scale(1.03); 
+}
+
+
+/* ==========================================
+   5. BUTTONS & RATINGS
+   ========================================== */
+.btn-favorite {
+    background: rgba(255, 255, 255, 0.85); 
+    border: none;
+    width: 38px;
+    height: 38px;
+    border-radius: 50%; 
+    color: #6c757d;     
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    backdrop-filter: blur(4px); 
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.btn-favorite:hover {
+    background: #ffffff;
+    color: #dc3545; 
+    transform: scale(1.1);
+}
+
+.btn-favorite.active {
+    color: #dc3545 !important;
+}
+
+.rating-stars {
+    color: #ffc107; 
+}
+
+.btn-buy {
+    background-color: #0d6efd;
+    border: none;
+    transition: all 0.2s ease;
+}
+
+.btn-buy:hover {
+    background-color: #0b5ed7;
+    box-shadow: 0 4px 10px rgba(13, 110, 253, 0.3); 
+}
+
+
+/* ==========================================
+   6. RESPONSIVE FOR MOBILE & TABLET
+   ========================================== */
+@media (max-width: 991.98px) {
+    /* រៀបចំការបង្ហាញ Menu ជាលក្ខណៈបញ្ឈរចុះក្រោមនៅលើទូរស័ព្ទជំនួសឱ្យការបាត់ទាំងស្រុង */
+    .navbar-collapse .Menu {
+        display: flex !important;
+        flex-direction: column;
+        width: 100%;
+        margin: 15px 0;
+        padding-left: 15px;
+    }
+    
+    .Menu li {
+        margin: 10px 0;
+        width: 100%;
+    }
+    
+    .Menu input {
+        width: 100%; /* ឱ្យប្រអប់ Search រីកពេញអេក្រង់ទូរស័ព្ទ */
+        max-width: 100%;
+    }
+
+    .navbar-brand {
+        margin-left: 15px; /* បន្ថយគម្លាត Logo នៅលើទូរស័ព្ទកុំឱ្យដិតគែមពេក */
+        font-size: 28px;   /* បង្រួមទំហំអក្សរ Logo បន្តិចដើម្បីកុំឱ្យធ្លាក់ជួរ */
+    }
+}
+/* ប្រអប់ផ្ទុក Menu ក្នុង Sidebar */
+.sidebar-menu-container {
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sidebar-header h3 {
+    margin-top: 0;
+    margin-bottom: 25px;
+    font-size: 22px;
+    color: #1a1a2e;
+    border-bottom: 2px solid #f0f0f0;
+    padding-bottom: 10px;
+}
+
+/* រៀបចំ List ឱ្យទៅជាជួរបញ្ឈរចុះក្រោម */
+.sidebar-links-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column; /* រៀបចុះក្រោម */
+    gap: 8px; /* គម្លាតរវាង Menu នីមួយៗ */
+}
+
+/* ម៉ូតរបស់ Link នីមួយៗ */
+.sidebar-links-list li a {
+    display: block;
+    padding: 12px 15px;
+    color: #444444;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+}
+
+/* ពេលយក Mouse ដាក់ពីលើ (Hover) */
+.sidebar-links-list li a:hover {
+    background-color: #f5f5f7; /* ពណ៌ផ្ទៃពេល Hover */
+    color: #007bff; /* ដូរអក្សរជាពណ៌ខៀវ */
+    padding-left: 20px; /* រុញអក្សរទៅស្តាំបន្តិចបង្កើនភាពទាក់ទាញ */
+}kor
+
+/* បន្ទាត់ខណ្ឌដាច់ដោយឡែកមុនដល់ Sign Out */
+.sidebar-links-list .logout-divider {
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 15px 0;
+}
+
+/* ម៉ូតសម្រាប់ប៊ូតុង Sign Out ឱ្យលេចធ្លោបែបអាជីព */
+.sidebar-links-list li a.sidebar-logout-btn {
+    color: #dc3545; /* អក្សរពណ៌ក្រហម */
+    background-color: rgba(220, 53, 69, 0.05); /* ផ្ទៃក្រហមព្រាលៗ */
+}
+
+/* ពេល Hover លើ Sign Out */
+.sidebar-links-list li a.sidebar-logout-btn:hover {
+    background-color: #dc3545;
+    color: #ffffff; /* អក្សរដូរជាពណ៌ស */
+    padding-left: 15px;
+}
